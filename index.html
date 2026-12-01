@@ -126,20 +126,17 @@
 
 <main>
 
-<!-- ============ HERO / SCROLL FILM ============ -->
+<!-- ============ HERO ============ -->
 <section class="hero" id="top" data-hero>
   <div class="hero__stage">
     <div class="hero__panel">
 
       <div class="hero__media" aria-hidden="true">
         <img class="hero__poster" src="assets/img/hero-start.webp" alt="" width="1920" height="1080">
-        <video class="hero__film" muted playsinline preload="none" tabindex="-1"></video>
         <video class="hero__idle" muted playsinline loop preload="none" tabindex="-1"></video>
       </div>
-      <canvas class="hero__seeds" aria-hidden="true"></canvas>
 
-      <!-- Chapter 0: the pitch -->
-      <div class="hero__copy" data-chapter="0">
+      <div class="hero__copy">
         <p class="pill pill--status" data-open-status>
           <span class="dot"></span><span data-open-text>Free, no-obligation quotes</span>
         </p>
@@ -149,7 +146,7 @@
         </h1>
         <p class="hero__lede">Landscaping, fencing, patios and driveways for homes and businesses across Redditch, Worcestershire and the West Midlands — with clear, itemised quotes and no hidden costs.</p>
         <div class="hero__cta">
-          <a class="btn btn--dark btn--lg" href="#quote" data-track="quote_hero" data-magnetic>
+          <a class="btn btn--dark btn--lg" href="#quote" data-track="quote_hero">
             Get my free quote
             <span class="btn__dot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
           </a>
@@ -165,35 +162,9 @@
         </ul>
       </div>
 
-      <!-- Chapters 1–3 play over the film as you scroll -->
-      <div class="chapter" data-chapter="1">
-        <p class="chapter__step">01 — Clear &amp; prepare</p>
-        <h2 class="chapter__title">First, we strip it <em>back.</em></h2>
-        <p class="chapter__text">Overgrowth cleared, waste taken away and the groundwork done properly — the part you never see, but always feel.</p>
-      </div>
-      <div class="chapter" data-chapter="2">
-        <p class="chapter__step">02 — Build</p>
-        <h2 class="chapter__title">Then we build it <em>right.</em></h2>
-        <p class="chapter__text">Patios, paths, fencing and raised beds, installed to the plan and the price we agreed.</p>
-      </div>
-      <div class="chapter" data-chapter="3">
-        <p class="chapter__step">03 — Finish</p>
-        <h2 class="chapter__title">And leave it looking <em>great.</em></h2>
-        <p class="chapter__text">Fresh turf, planting and a spotless site. All that's left is to enjoy it.</p>
-        <a class="btn btn--dark" href="#quote" data-track="quote_film">
-          Start my free quote
-          <span class="btn__dot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </a>
-      </div>
-
-      <div class="hero__rail" aria-hidden="true">
-        <span>Grass</span>
-        <span class="hero__rail-track"><span class="hero__rail-fill"></span></span>
-        <span>Greatness</span>
-      </div>
-      <p class="hero__hint" aria-hidden="true">
-        <span class="hero__hint-mouse"></span>Scroll to watch a garden transform
-      </p>
+      <a class="hero__hint" href="#transformation" data-track="hint_film">
+        <span class="hero__hint-mouse" aria-hidden="true"></span>See a garden transform
+      </a>
     </div>
   </div>
 </section>
@@ -207,6 +178,49 @@
     <div class="ticker__group" aria-hidden="true">
       <span>Garden landscaping</span><i></i><span>Patios &amp; driveways</span><i></i><span>Fencing &amp; gates</span><i></i><span>Turfing</span><i></i><span>Lawn care</span><i></i><span>Garden maintenance</span><i></i><span>Weed control</span><i></i><span>Garden clearance</span><i></i>
     </div>
+  </div>
+</section>
+
+<!-- ============ TRANSFORMATION FILM (plays by itself, not tied to scrolling) ============ -->
+<section class="grow" id="transformation" data-grow>
+  <div class="wrap">
+    <header class="head head--row">
+      <div>
+        <p class="eyebrow"><span class="dot"></span>How a project unfolds</p>
+        <h2 class="h2" data-split>Watch a garden go from grass to <em>greatness.</em></h2>
+      </div>
+      <p class="head__lede" data-reveal>An illustration of how a project comes together: clear, build, finish.</p>
+    </header>
+  </div>
+
+  <div class="grow__panel">
+    <div class="grow__media" aria-hidden="true">
+      <img class="grow__poster" src="assets/img/hero-start.webp" data-end="assets/img/hero-end.webp" alt="" loading="lazy" width="1920" height="1080">
+      <video class="grow__film" muted playsinline preload="none" tabindex="-1"></video>
+    </div>
+
+    <div class="grow__card">
+      <ol class="grow__steps">
+        <li class="grow__step is-active">
+          <button type="button"><span class="grow__num">01</span>Clear &amp; prepare</button>
+          <div class="grow__desc"><p>Overgrowth cleared, waste taken away and the groundwork done properly — the part you never see, but always feel.</p></div>
+        </li>
+        <li class="grow__step">
+          <button type="button"><span class="grow__num">02</span>Build</button>
+          <div class="grow__desc"><p>Patios, paths, fencing and raised beds, installed to the plan and the price we agreed.</p></div>
+        </li>
+        <li class="grow__step">
+          <button type="button"><span class="grow__num">03</span>Finish</button>
+          <div class="grow__desc"><p>Fresh turf, planting and a spotless site. All that's left is to enjoy it.</p></div>
+        </li>
+      </ol>
+      <a class="btn btn--dark" href="#quote" data-track="quote_film">Start my free quote <span class="btn__dot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+    </div>
+
+    <button class="grow__replay" type="button" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.600-5.900"/><path d="M4 4v5h5"/></svg>Replay
+    </button>
+    <div class="grow__bar" aria-hidden="true"><span></span></div>
   </div>
 </section>
 
@@ -292,7 +306,7 @@
 <section class="why" id="why">
   <div class="why__panel">
     <div class="why__bg" aria-hidden="true">
-      <img src="assets/img/moss-dark.webp" alt="" loading="lazy" width="1920" height="1080" data-parallax="0.12">
+      <img src="assets/img/moss-dark.webp" alt="" loading="lazy" width="1920" height="1080">
     </div>
     <canvas class="why__petals" aria-hidden="true"></canvas>
 
@@ -353,7 +367,7 @@
         <p class="eyebrow"><span class="dot"></span>Our work</p>
         <h2 class="h2" data-split>Real gardens, <em>really</em> transformed.</h2>
       </div>
-      <p class="head__lede" data-reveal>Every photo here is a job completed by our team. Drag to explore, or tap any image to enlarge.</p>
+      <p class="head__lede" data-reveal>Every photo here is a job completed by our team. Swipe or use the arrows to explore, and tap any image to enlarge.</p>
     </header>
   </div>
 
@@ -376,7 +390,13 @@
       </div>
     </div>
   </div>
-  <div class="wrap work__bar" aria-hidden="true"><span class="work__progress"><span></span></span></div>
+  <div class="wrap work__bar">
+      <span class="work__progress" aria-hidden="true"><span></span></span>
+      <div class="work__nav">
+        <button type="button" data-gallery-nav="-1" aria-label="Previous photos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+        <button type="button" data-gallery-nav="1" aria-label="More photos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -413,7 +433,7 @@
     </ol>
 
     <div class="process__cta" data-reveal>
-      <a class="btn btn--dark btn--lg" href="#quote" data-track="quote_process" data-magnetic>Start step one <span class="btn__dot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      <a class="btn btn--dark btn--lg" href="#quote" data-track="quote_process">Start step one <span class="btn__dot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
       <span>or call <a class="link" href="tel:+447399355433" data-track="call_process">07399 355433</a></span>
     </div>
   </div>
@@ -558,7 +578,7 @@
         </ul>
 
         <div class="quote__photo" data-reveal>
-          <img src="assets/img/garden-after.webp" alt="" loading="lazy" width="1600" height="905" data-parallax="0.08">
+          <img src="assets/img/garden-after.webp" alt="" loading="lazy" width="1600" height="905">
         </div>
       </div>
 
@@ -737,7 +757,6 @@
 
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
-<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js" defer></script>
 <script src="js/main.js" defer></script>
 </body>
 </html>
